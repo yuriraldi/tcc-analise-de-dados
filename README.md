@@ -36,7 +36,7 @@ Os dados foram extraídos do Módulo Curso dos **Microdados do Censo da Educaç�
 
 ```text
 ├── notebooks/
-│   └── analise_evasao_ti_2024.ipynb   # Pipeline completa em Python (ETL, estatística e gráficos)
+│   └── extrair_dados_tcc.ipynb   # Pipeline completa em Python (ETL, estatística e gráficos)
 ├── img/                               # Visualizações exportadas para o artigo e documentação
 ├── .gitignore                         # Ignora bases CSV brutas e arquivos temporários
 ├── requirements.txt                   # Bibliotecas Python utilizadas
@@ -56,4 +56,3 @@ Os dados foram extraídos do Módulo Curso dos **Microdados do Censo da Educaç�
 
 **Yuri Raldi Gesser Bohora**  
 Bacharel em Sistemas de Informação — UNIBAVE  
-Orientação: Prof. Vinicius
