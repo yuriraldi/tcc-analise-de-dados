@@ -35,8 +35,8 @@ Os dados foram extraídos do Módulo Curso dos **Microdados do Censo da Educaç�
 ## Estrutura do Repositório
 
 ```text
-├── notebooks/
-│   └── extrair_dados_tcc.ipynb   # Pipeline completa em Python (ETL, estatística e gráficos)
+   
+└── extrair_dados_tcc.ipynb            # Pipeline completa em Python (ETL, estatística e gráficos)
 ├── img/                               # Visualizações exportadas para o artigo e documentação
 ├── .gitignore                         # Ignora bases CSV brutas e arquivos temporários
 ├── requirements.txt                   # Bibliotecas Python utilizadas
