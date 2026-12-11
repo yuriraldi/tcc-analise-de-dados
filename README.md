@@ -1,4 +1,4 @@
-# Evasão Acadêmica nos Cursos de Tecnologia da Informação no Brasil (Censo INEP 2024)
+# Evasão Acadêmica nos Cursos de Tecnologia da Informação no Brasil: uma analise de dados estrutural a partir do censo da educação superior
 
 Análise exploratória e estatística sobre os padrões estruturais de desvinculação acadêmica nos cursos superiores de Computação e Tecnologias da Informação e Comunicação (TIC) no Brasil, desenvolvida como Trabalho de Conclusão de Curso (TCC) em Sistemas de Informação no **UNIBAVE**.
 
