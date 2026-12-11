@@ -1,0 +1,6 @@
+*.csv
+*.zip
+*.docx
+*.xlsx
+venv/
+.ipynb_checkpoints/
